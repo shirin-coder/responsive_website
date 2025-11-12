@@ -1,0 +1,561 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(241, 243, 250, 1);
+}
+
+/* navbar */
+header {
+    margin: 30px 150px 0px 150px;
+
+}
+
+.navbar {
+    display: flex;
+    max-width: 1140px;
+    align-items: center;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.nav-elements {
+
+    display: flex;
+    align-items: center;
+}
+
+.nav-elements .home {
+    color: rgba(37, 36, 50, 1);
+    font-size: 1.5rem;
+}
+
+.nav-elements .span {
+    font-weight: 300;
+    font-size: 1rem;
+    color: rgba(137, 135, 161, 1);
+}
+
+.nav-elements h2 {
+    margin-right: 48px;
+}
+
+.nav-elements>div {
+    display: flex;
+    align-items: center;
+}
+
+.cart i {
+    margin-right: 10px;
+}
+
+.cart h3 {
+    font-weight: 400;
+}
+
+/* navbar finished */
+
+/* banner styles */
+.banner {
+    /* background-color: aqua; */
+    margin-top: 120px;
+    margin-bottom: 120px;
+    display: flex;
+    align-items: center;
+}
+
+.banner-content {
+    margin-top: 162px;
+}
+
+.banner-content h1 {
+    font-family: "Noto Serif", serif;
+    font-size: 4rem;
+    margin-bottom: 13px;
+}
+
+.banner-content .span1,
+.span2 {
+    color: rgba(233, 90, 8, 1);
+}
+
+.banner-content p {
+    font-family: "Inter", sans-serif;
+    font-size: 1.3rem;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.banner-image {
+    margin-top: 106px;
+}
+
+/* banner finished */
+
+/* plants */
+.plants-container {
+    max-width: 1140px;
+    /* background-color: beige; */
+    margin: 0 auto 210px auto;
+}
+
+.plants-content {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.plants-content h2 {
+    font-size: 3.1rem;
+}
+
+.plants-content p {
+    font-size: 1.3rem;
+}
+
+.plants-image {
+    /* margin-bottom: 30px; */
+}
+
+.plants-card {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.plant-card1 p,
+h2 {
+    text-align: center;
+}
+
+.plant-card1 p {
+    font-size: 1.3rem;
+    font-weight: 200px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.plant-card1 {
+    font-family: "Inter", sans-serif;
+}
+
+.plant-card1 h2 {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+.plant-card1 button,
+.form-btn {
+    width: 270px;
+    height: 50px;
+    color: white;
+    display: block;
+    margin: 0 auto;
+    font-weight: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0px;
+    padding: 26px 50px;
+    font-size: 1rem;
+    background-color: rgba(233, 90, 8, 1);
+}
+
+.plant-card1 h3 {
+    margin-top: 30px;
+}
+
+/* plants finished */
+
+/* lover styles */
+.lover-container {
+    display: flex;
+    max-width: 1140px;
+    margin: 0 auto;
+    gap: 60px;
+    align-items: center;
+}
+
+.lover-content h1 {
+    font-size: 3.1rem;
+    margin-bottom: 20px;
+    font-family: "Noto Serif", serif;
+}
+
+.lover-container ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+.lover-content li {
+    margin-bottom: 20px;
+    color: rgba(0, 0, 0, 0.5);
+    font-size: 1.3rem;
+    line-height: 1.7;
+}
+
+.lover-container {
+    position: relative;
+
+}
+
+.badge {
+    position: absolute;
+    top: -150px;
+    left: 340px;
+
+    width: 286px;
+    height: 286px;
+
+}
+
+/* deals */
+
+.deal-container {
+    margin-bottom: 120px;
+    margin-top: 133px;
+    max-width: 100%;
+    text-align: center;
+}
+
+.deal-container h1 {
+    margin-bottom: 16px;
+}
+
+.deal-container p {
+    font-size: 1.3rem;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.deals-images {
+
+    gap: 28px;
+    margin: 120px auto;
+    max-width: 1140px;
+    display: flex;
+}
+
+.deals-pic1 {
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.deals-pic1 img,
+.deals-pic2 img {
+    border-radius: 14px;
+    filter: brightness(60%);
+}
+
+/* deals finished */
+
+
+/* join section */
+
+.join-container {
+    background-image: url('assets/news-letter-bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-color: aquamarine; */
+    max-width: 100%;
+    padding: 200px 300px;
+    text-align: center;
+}
+
+.join-container h1 {
+    font-size: 3.1rem;
+    color: rgba(255, 255, 255, 1);
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-top: 23px;
+}
+
+input[type="text"] {
+    padding: 15px 20px;
+    width: 644px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.form-btn {
+    width: 270px;
+    color: white;
+    font-weight: 500;
+    border: none;
+    font-size: 1rem;
+    background-color: rgba(233, 90, 8, 1);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 15px 50px;
+    height: auto;
+    margin: 0;
+}
+
+/* footer */
+
+.footer-container {
+    max-width: 100%;
+    padding: 50px 160px;
+}
+
+.footer-contents {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; 
+    /* background-color: antiquewhite; */
+}
+
+.footer-part1 {
+    width: 360px;
+    margin-right: 110px;
+}
+
+.footer-part1 p {
+    margin-top: 16px;
+    font-size: 1.3rem;
+}
+
+.footer-part2,
+.footer-part3 {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.footer-part4 {
+    display: flex;
+    gap: 20px;
+    margin-left: 260px; 
+}
+
+/* Ensure the footer elements do not collapse */
+.footer-part2,
+.footer-part3,
+.footer-part4 {
+    flex-grow: 1;
+}
+
+/* Adjust the spacing for the footer */
+.footer-part2 {
+    margin-right: 110px;
+}
+
+
+
+/* mobile responsive */
+
+@media screen and (max-width:576px) {
+    header {
+        margin: 18px;
+    }
+
+    .cart {
+        margin-right: 10px;
+    }
+
+    .navbar {
+        width: 100%;
+    }
+
+    .nav-elements .home,
+    .span {
+        display: none;
+
+    }
+
+    .navbar img {
+        width: 63px;
+    }
+
+    /* banner */
+    .banner {
+        margin-top: 28px;
+        flex-direction: column-reverse;
+    }
+
+    .banner-image {
+        margin-top: 0px;
+        width: 100%;
+
+    }
+
+    .banner-image img {
+        margin: 0px;
+        width: 80%;
+        margin-left: 110px;
+
+    }
+
+    .banner-content {
+        margin-top: 28px;
+        width: 100%;
+
+    }
+
+    .banner-content h1 {
+        font-size: 1.5rem;
+        margin-bottom: 13px;
+    }
+
+    .banner-content p {
+        font-size: 1.14rem;
+    }
+
+    .banner-content .span2 {
+        display: block;
+    }
+
+    /* plants */
+
+
+    .plants-card {
+        margin: 10px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .plants-content {
+        width: 500px;
+        height: 117px;
+        margin: 0 auto 28px auto;
+
+    }
+
+    .plants-content h2 {
+        margin-bottom: 16px;
+        font-size: 1.5rem;
+    }
+
+    .plants-content p {
+        font-size: 1.1rem;
+    }
+
+    button {
+        width: 100%;
+        height: 50px;
+        margin: 0 auto;
+        padding: 20px 20px;
+
+    }
+
+    .plant-card1 {
+
+        /* background-color: aqua; */
+    }
+
+    /* trusted badge */
+    .badge {
+        display: none;
+    }
+
+    .lover-container {
+        flex-direction: column;
+        max-width: 1140px;
+        margin: 0 auto;
+        gap: 30px;
+        align-items: center;
+    }
+
+    .lover-content {
+        margin: 16px;
+    }
+
+    br {
+        display: none;
+    }
+
+    .lover-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .lover-content li {
+        font-size: 1rem;
+        margin-bottom: 16px;
+        line-height: 1.5;
+    }
+
+    /* lover finished */
+
+    /* deals container */
+    .deal-content {
+        margin-bottom: 50px;
+    }
+
+    .deal-container p {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .deals-images {
+        flex-direction: column;
+        margin: 15px;
+    }
+
+    .deals-pic1 img {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .deals-pic2 img {
+        width: 90%;
+    }
+
+    /* join */
+
+    .join-container {
+        width: 100%;
+        padding: 110px 36px 64px 36px;
+    }
+
+    .join-container h1 {
+        font-size: 1.4rem;
+    }
+
+    input[type="text"] , .form-btn{
+        padding: 23px 36px;
+     
+    }
+
+    /* footer */
+    .footer-container{
+        padding: 0;
+        margin: 15px;
+    }
+    .footer-contents{
+        /* background-color: antiquewhite; */
+        width: 100%;
+        flex-direction: column;
+       
+    }
+    .footer-part3{
+        margin-top: 20px;
+        /* background-color: aqua; */
+    }
+    .footer-part4{
+        margin-left: 0;
+        margin-top: 20px;
+        margin-bottom: 50px;
+        /* background-color: brown; */
+    }
+
+    .footer-part2{
+        margin-right: 0;
+    }
+
+
+}
